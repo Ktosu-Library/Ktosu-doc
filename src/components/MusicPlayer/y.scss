@@ -1,0 +1,32 @@
+.scroll-wrap {
+  max-width: 100%;
+  position: relative;
+  display: inline-block;
+  vertical-align: top;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.scroll-item {
+  position: relative;
+  animation: scroll linear 7s alternate infinite;
+  float: left;
+}
+@keyframes scroll {
+  0% {
+    left: 0;
+    transform: translateX(0);
+  }
+  20% {
+    left: 0;
+    transform: translateX(0);
+  }
+
+  80% {
+    left: 100%;
+    transform: translateX(-100%);
+  }
+  100% {
+    left: 100%;
+    transform: translateX(-100%);
+  }
+}
